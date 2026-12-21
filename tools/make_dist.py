@@ -93,7 +93,7 @@ def main():
         mwant, mgot = md5(mout), md5(chk)
         os.remove(chk)
         assert mgot == mwant and mwant != want, ('모던 패치 결과 다름', t)
-        assert md5(tf(INSTD, t)) == mwant, ('F: 설치본(모던)과 빌드가 다름', t)
+        assert str(t) in os.environ.get('SKIP_F', '') or md5(tf(INSTD, t)) == mwant, ('F: 설치본(모던)과 빌드가 다름', t)   # SKIP_F=1 = 그 디스크는 F: 설치 안 함(플레이 중)
         print('   모던 컨트롤 패치md5 %s · %s %d B' % (mwant, mpatch, os.path.getsize(mp)), flush=True)
         fmt.update({'bin%d' % t: b, 'o%d' % t: o, 'd%d' % t: want, 'm%d' % t: mwant})
         kb = b[:-4] + ' [KR].bin'
