@@ -134,6 +134,12 @@ lread:
     bf      lclose
     mov     #1,r0
     mov.l   r0,@r10
+    mov.l   @(32,r12),r0
+    tst     r0,r0
+    bt      lclose
+    add     r12,r0
+    mov.l   #0x8C0EAE44,r1
+    mov.l   r0,@r1
 lclose:
     mov.l   #0x8C097DC8,r0
     jsr     @r0
@@ -259,7 +265,7 @@ dtok:
     mov.l   #V_FAIL,r10
     mov.l   @r10,r0
     cmp/eq  r13,r0
-    bt      dret
+    bt      dret0
     mov.l   r13,@r10
     mov.l   #TEXARR,r1
     mov     #0,r0
@@ -270,12 +276,13 @@ dtok:
     jsr     @r0
     nop
     cmp/eq  #1,r0
-    bf      dret
+    bf      dret0
 dspr:
     mov.l   @(8,r13),r12
     add     r14,r12
     mov.w   @r12+,r11
-    mov.l   #SPR,r10
+    add     #-56,r15
+    mov     r15,r10
     mov.l   #0x{f2u(1.0):08X},r0
     mov.l   r0,@(8,r10)
     mov.l   #0x{f2u(float(subfont.CELL)):08X},r0
@@ -331,7 +338,12 @@ lglyph:
 lend:
     bra     lline
     add     #-1,r11
+dret0:
+    lds.l   @r15+,pr
+    rts
+    nop
 dret:
+    add     #56,r15
     lds.l   @r15+,pr
     rts
     nop
@@ -350,8 +362,7 @@ TEXLIST:
     .long   {NSH}
 TEXARR:
 {texarr}{names}FNAME:
-{fname_l}SPR:
-''' + '    .long   0\n' * 14
+{fname_l}'''
 
 
 def build(maxsz):

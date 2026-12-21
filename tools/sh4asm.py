@@ -225,6 +225,13 @@ def assemble(text, base=0):
         if op == 'sts' and a[0].lower() == 'fpul': return 0x005a | (R(a[1]) << 8)
         if op == 'float': return 0xf02d | (F(a[1]) << 8)
         if op == 'ftrc': return 0xf03d | (F(a[0]) << 8)
+        # 12-21 D2 모던 컨트롤: fabs·fneg·fcmp·fsts·flds
+        if op == 'fabs': return 0xf05d | (F(a[0]) << 8)
+        if op == 'fneg': return 0xf04d | (F(a[0]) << 8)
+        if op == 'fcmp/gt': return 0xf005 | (F(a[1]) << 8) | (F(a[0]) << 4)   # T = FRn > FRm
+        if op == 'fcmp/eq': return 0xf004 | (F(a[1]) << 8) | (F(a[0]) << 4)
+        if op == 'fsts': return 0xf00d | (F(a[1]) << 8)                       # fsts fpul,FRn
+        if op == 'flds': return 0xf01d | (F(a[0]) << 8)                       # flds FRm,fpul
         if op in ('fadd', 'fsub', 'fmul', 'fdiv'):
             return (0xf000 | {'fadd': 0, 'fsub': 1, 'fmul': 2, 'fdiv': 3}[op]) | (F(a[1]) << 8) | (F(a[0]) << 4)
         if op in ('fmov', 'fmov.s'):

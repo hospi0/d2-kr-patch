@@ -16,6 +16,7 @@ PNG = os.path.join(ROOT, 'work', 'gfx', 'png')
 F_REG = r"C:\Windows\Fonts\malgunbd.ttf"   # 게임에서 0.6배로 줄여 찍혀서 굵게
 S = 4
 RIGHT_ALIGN = {'GFX_SAVE_16', 'GFX_SAVE_17', 'GFX_SAVE_18'}
+# 예/아니요 왼쪽 정렬(하스피 12-21): 원래 はい 는 いいえ 와 가운데 맞춤이라 (いいえ폭−はい폭)/2 만큼 들여 있음 → 그만큼 왼쪽으로(자기 칸 안)
 
 
 def render(t, px, font=F_REG):
@@ -51,6 +52,8 @@ def main():
         src = os.path.join(PNG, img + '.png')
         a, boxes = seg(src, gap)
         o = a.copy()
+        bw = {r['id']: boxes[int(r['상자'])][2] - boxes[int(r['상자'])][0] for r in rs}
+        yes_shift = (bw['GFX_SAVE_15'] - bw['GFX_SAVE_14']) // 2 if 'GFX_SAVE_14' in bw and 'GFX_SAVE_15' in bw else 0
         for r in rs:
             b = boxes[int(r['상자'])]
             x0, y0, x1, y1 = b
@@ -71,6 +74,7 @@ def main():
                 # 원래 글자에 옅은(알파 17) 그림자 글자가 몇 px 떨어져 겹쳐 있음 → 상자 둘레 4px 까지 통째로 비움
                 a[max(0, y0 - 4):y1 + 5, max(0, x0 - 4):min(a.shape[1], x1 + 5)] = 0
             key, _, part = r['id'].partition('#')
+            if key == 'GFX_SAVE_14': x0 -= yes_shift
             t = ko[key]
             if part: t = re.split(r'　+', t)[int(part)].strip()
             m, px, sx = fit(t, 18, lim - x0, 20)

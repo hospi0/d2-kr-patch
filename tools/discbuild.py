@@ -87,7 +87,7 @@ def changes(n, dc):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--write', action='store_true'); a = ap.parse_args()
-    for n in (1, 2, 3, 4):
+    for n in [int(x) for x in os.environ.get('DISCS', '1234')]:
         dc = Disc(n); ch = changes(n, dc)
         t3 = dc.track_of(45016)
         nw, pos, nrec = newfile_writes(n, dc)

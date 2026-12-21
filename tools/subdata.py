@@ -155,7 +155,12 @@ def build(disc):
         cue_tabs.append((keys[k], cues))
     # 배치
     off_pvm = 0x40                                         # 글꼴 PVM = 고정 위치(네 장 같은 자리 — 텍스처 표가 RAM 위치를 기억)
-    head = off_pvm + ((len(pvm) + 31) & ~31)
+    mc = b''
+    if os.environ.get('MODERN', '1') != '0':
+        import modern
+        mc = bytes(modern.blob())
+    off_mc = (off_pvm + len(pvm) + 31) & ~31 if mc else 0        # 모던 컨트롤 코드(네 장 같은 자리)
+    head = ((off_mc + len(mc)) if mc else off_pvm + len(pvm)) + 31 & ~31
     off_items = head; n_items = len(cue_tabs)
     off_glyph = off_items + 16 * n_items
     off_cues = off_glyph + 16 * len(chars)
@@ -170,7 +175,9 @@ def build(disc):
     glyph_b = b''.join(struct.pack('<ffII', table[c][1], table[c][2], subfont.GBIX0 + table[c][0], table[c][3]) for c in chars)
     body = items_b + glyph_b + cues_b + pages_b
     out = struct.pack('<4sIIIIIII', b'D2KR', 1, off_items, n_items, off_glyph, len(chars), off_pvm, len(pvm))
+    out += struct.pack('<II', off_mc, len(mc))
     out += b'\0' * (off_pvm - len(out)) + pvm
+    if mc: out += b'\0' * (off_mc - len(out)) + mc
     out += b'\0' * (head - len(out)) + body
     out += b'\0' * (-len(out) % 2048)
     os.makedirs(OUT, exist_ok=True)
