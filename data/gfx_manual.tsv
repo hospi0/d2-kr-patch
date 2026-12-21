@@ -1,0 +1,111 @@
+# 그림 문구 조각 손 옮김(2026-12-21) — id \t 일본어 \t 그림(같은 글 든 그림들, 쉼표) \t 메모
+# 저장 문구 묶음: P_SUBST02/007·008(게임 중), TITLELOAD/006·007(타이틀 불러오기), Q_ITEMNAMEW[A-D]/001(카메라 저장)
+SAVE_01	メモリーカードの空きが不足しています	P_SUBST02/007,Q_ITEMNAMEW*/001
+SAVE_02	ポートA	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_03	ポートB	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_04	ポートC	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_05	ポートD	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_06	セーブには5ブロックの空きが必要です	P_SUBST02/007
+SAVE_07	セーブには　ブロックの空きが必要です	TITLELOAD/006,Q_ITEMNAMEW*/001	빈칸에 숫자 그림이 따로 찍힘
+SAVE_08	メモリーカードの準備が出来ていません	P_SUBST02/007,TITLELOAD/006
+SAVE_09	現在使用しているコントローラに	P_SUBST02/007,TITLELOAD/006	다음 줄 SAVE_10 과 이어짐
+SAVE_10	メモリーカードをセットしてください	P_SUBST02/007,TITLELOAD/006
+SAVE_11	を行うファイルを選択して下さい	P_SUBST02/007,TITLELOAD/006	앞에 SAVE_16(セーブ)/SAVE_17(ロード) 조각이 붙음
+SAVE_12	このファイルにはデータが存在します	P_SUBST02/007,TITLELOAD/006
+SAVE_13	上書きしてもよろしいですか？	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_14	はい	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_15	いいえ	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_16	セーブ	P_SUBST02/007,TITLELOAD/006	조각(뒤에 SAVE_11·19·20·21 이 붙음)
+SAVE_17	ロード	P_SUBST02/007,TITLELOAD/006	조각
+SAVE_18	コメント	P_SUBST02/007,TITLELOAD/006	조각
+SAVE_19	が終了しました	P_SUBST02/007,TITLELOAD/006	앞에 セーブ/ロード/コメント 조각
+SAVE_20	に失敗しました	P_SUBST02/007,TITLELOAD/006	앞에 セーブ/ロード/コメント 조각
+SAVE_21	中です	P_SUBST02/007,TITLELOAD/006	앞에 セーブ/ロード/コメント 조각
+SAVE_22	メモリーカードを抜かないで下さい	P_SUBST02/007,Q_ITEMNAMEW*/001
+SAVE_23	セーブ、またはロードを選択して下さい	P_SUBST02/007,TITLELOAD/006
+SAVE_24	新規にファイルを作成します	P_SUBST02/007,TITLELOAD/006	다음 줄 SAVE_25 와 이어짐
+SAVE_25	よろしいですか？	P_SUBST02/007,TITLELOAD/006
+SAVE_26	見たい写真を選択して下さい	P_SUBST02/007,TITLELOAD/006
+SAVE_27	データのロードを行います	P_SUBST02/007,TITLELOAD/006
+SAVE_28	拡張ソケット1	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_29	拡張ソケット2	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001
+SAVE_30	ロードするデータがありません	P_SUBST02/007,TITLELOAD/006
+SAVE_31	サブタイトル	P_SUBST02/007,TITLELOAD/006
+SAVE_32	を行うメモリーカードを選択して下さい	P_SUBST02/007,TITLELOAD/006	앞에 セーブ/ロード 조각
+SAVE_33	コメントを変更する写真を選択して下さい	P_SUBST02/007,TITLELOAD/006
+SAVE_34	データがありません	P_SUBST02/008,TITLELOAD/007
+SAVE_35	メモリーカードをチェックしています	P_SUBST02/008,TITLELOAD/007,Q_ITEMNAMEW*/001
+SAVE_36	使用するメモリーカードを選択して下さい	P_SUBST02/008,TITLELOAD/007
+SAVE_37	フォトデータがロードされていません	P_SUBST02/008,TITLELOAD/007
+SAVE_38	コメント変更の内容をセーブします	P_SUBST02/008,TITLELOAD/007
+SAVE_39	削除する写真を選択して下さい	P_SUBST02/008
+SAVE_40	写真を削除します	P_SUBST02/008
+SAVE_41	削除しています	P_SUBST02/008
+SAVE_42	写真を削除しました	P_SUBST02/008
+SAVE_43	写真の削除に失敗しました	P_SUBST02/008
+SAVE_44	このエリアのマップを持っていません	P_SUBST02/008
+SAVE_45	セーブを行うメモリーカードを選択して下さい	Q_ITEMNAMEW*/001
+SAVE_46	PHOTO　のデータが存在しています	Q_ITEMNAMEW*/001	빈칸에 번호
+SAVE_47	セーブが終了しました	Q_ITEMNAMEW*/001
+SAVE_48	セーブに失敗しました	Q_ITEMNAMEW*/001
+SAVE_49	セーブ中です	Q_ITEMNAMEW*/001
+SAVE_50	撮影に失敗しました	Q_ITEMNAMEW*/001
+SAVE_51	PHOTOデータは9枚までです	Q_ITEMNAMEW*/001
+SAVE_52	データを削除してから撮影して下さい	Q_ITEMNAMEW*/001
+SAVE_53	ビジュアルメモリの空きが不足しています	TITLELOAD/006
+SAVE_54	ビジュアルメモリを抜かないで下さい	TITLELOAD/006
+# 사진·사냥 메뉴 단추(굵은 그림 글자) P_SUBST02/001
+MENU_01	ハンティング結果	P_SUBST02/001
+MENU_02	写真をロード	P_SUBST02/001
+MENU_03	アルバム	P_SUBST02/001
+MENU_04	写真にコメント	P_SUBST02/001
+MENU_05	写真を削除	P_SUBST02/001
+# 디스크 교체 Q_DISCCHANGE/002~005 (빈칸 = 숫자 그림 Q_DISCCHANGE/006)
+DISC_01	ディスク　を入れてください。	Q_DISCCHANGE/002
+DISC_02	このディスクはディスク　です。	Q_DISCCHANGE/003
+DISC_03	ディスク　を入れてください。	Q_DISCCHANGE/003
+DISC_04	このディスクは「Dの食卓2」のゲームディスク	Q_DISCCHANGE/004	다음 줄과 이어짐
+DISC_05	ではありません。	Q_DISCCHANGE/004,Q_DISCCHANGE/005
+DISC_06	「Dの食卓2」のディスク　を入れてください。	Q_DISCCHANGE/004,Q_DISCCHANGE/005
+DISC_07	これは、Dreamcast用のゲームディスク	Q_DISCCHANGE/005	다음 줄과 이어짐
+# 체험판 끝 안내 Q_CONTINUETEXT1/000
+CONT_01	この後、本編がスタートします。キンバリーと会話をし、武器やアイテムを手に入れ吹雪吹き荒れる、外の世界へと出て行くことになります。『Dの食卓2』は、このようなイベントシーン全てがリアルタイムの描画で行われ、ストーリーの進行に合わせて数多く組み込まれています。また、イベントシーンの他、建物内でのアドベンチャー、外での移動、モンスターとのバトルの、4つの要素で『Dの食卓2』は構成されています。	Q_CONTINUETEXT1/000	체험판(ドリマガGD)용일 수 있음 — 본편에서 쓰이는지 확인 필요
+# 시작 경고 ZWARNING
+WARN_01	本ソフトには、	ZWARNING
+WARN_02	残酷・グロテスクな表現が含まれています。	ZWARNING
+# 디스크별 지도 설명 P_COMTIT18 (1장 = 지도A 는 설명문 표 GFX_P_COMTIT18_*)
+MAPB_T	地図B	P_COMTIT18__d2
+MAPB_B	広大な森と、幾つかの山に囲まれた、マリーン地区の地図。フランス語で「邪悪」という意味を持つ大きなマリーン湖が載っている。BSトラベラーズ発行、縮尺は6千分の1程度の簡易版携帯用地図。	P_COMTIT18__d2
+MAPC_T	地図C	P_COMTIT18__d3
+MAPC_B	ダスキー川より南にあたるモレーン地区、タカカウ・エリアの地図。巨大なコンドル・ピークと呼ばれる峰を削って作られたため起伏が激しく、道が入り組んでいる。北にはモレーン北地区への石橋がある。	P_COMTIT18__d3
+MAPD_T	地図D	P_COMTIT18__d4
+MAPD_B	ダスキー川によって南北に分けられるモレーン地区の地図。地区北部、石橋の北には巨大なアイリス・クレーターがあり、その北には永きに渡り、人々から畏怖されてきた山、デスマウンテンがそびえ立っている。	P_COMTIT18__d4
+# 지도 지명표(MapPointW_*) — 1장 P_SUBSTAT/025·P_SUBST01/036, 2장 P_SUBST01__d2/037, 3·4장 P_SUBST01__d3·d4/037
+MAPP_A01	墜落現場	P_SUBSTAT/025
+MAPP_A02	ルフス・ルックアウト	P_SUBSTAT/025,P_SUBST01/036
+MAPP_A03	石の山小屋	P_SUBSTAT/025
+MAPP_A04	シャノン・マウンテン	P_SUBSTAT/025,P_SUBST01/036
+MAPP_A05	地下採掘場	P_SUBSTAT/025,P_SUBST01/036
+MAPP_A06	マウント・ポートン	P_SUBSTAT/025,P_SUBST01/036
+MAPP_A07	最初の山小屋	P_SUBSTAT/025,P_SUBST01/036
+MAPP_A08	墜落事故現場	P_SUBST01/036
+MAPP_A09	石造りの山小屋	P_SUBST01/036
+MAPP_B01	カスケード・マウンテン	P_SUBST01__d2/037
+MAPP_B02	観測所入口	P_SUBST01__d2/037
+MAPP_B03	マリーン・レイク	P_SUBST01__d2/037
+MAPP_B04	オリバー・ピーク	P_SUBST01__d2/037
+MAPP_B05	ブレナー薬品	P_SUBST01__d2/037
+MAPP_B06	トンネル	P_SUBST01__d2/037
+MAPP_B07	観測所	P_SUBST01__d2/037
+MAPP_B08	森の山小屋	P_SUBST01__d2/037
+MAPP_D01	タカカウ・ピークス	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D02	アイリス・フォールズ	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D03	北の石橋	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D04	音楽家の家	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D05	モレーン・レイク	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D06	デスマウンテン	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D07	マーサの家	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D08	宗教家の家	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D09	ルーシー・パートン研究所	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D10	ダスキー・リバー	P_SUBST01__d3/037,P_SUBST01__d4/037
+MAPP_D11	クレーター	P_SUBST01__d3/037,P_SUBST01__d4/037

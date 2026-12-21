@@ -1,0 +1,516 @@
+id	일본어	그림	y
+GFX_P_COMTIT00_T	サブマシンガン	P_COMTIT00	0
+GFX_P_COMTIT00_E	Sub Machinegun	P_COMTIT00	0
+GFX_P_COMTIT00_B	短機関銃。引き金を引くと、弾が自動的に連射される。命中精度がやや低く、弾自体の威力も小さいが、毎分500発以上の弾を連射できるので、近距離の戦闘では強力な武器となる。弾数制限なし。	P_COMTIT00	0
+GFX_P_COMTIT01_T	ライフル	P_COMTIT01	0
+GFX_P_COMTIT01_E	Rifle	P_COMTIT01	0
+GFX_P_COMTIT01_B	銃身が長く、内部にらせん状の溝が切ってある、遠距離の狙撃に適した銃。スコープを覗いて目標に狙いを定め、発射する。(LRトリガーでズーム可)兎や鳥など、雪原にいる動物は、このライフルで狩猟することができる。	P_COMTIT01	0
+GFX_P_COMTIT02_T	カメラ	P_COMTIT02	0
+GFX_P_COMTIT02_E	Camera	P_COMTIT02	0
+GFX_P_COMTIT02_B	EONOX社製のマニュアルフォーカス式一眼レフカメラ。レンズを通して入ってきた映像を直接見ながら被写体の構図を決める。景色や動物など、好きな風景を撮影し、アルバムへ最大9枚まで保存できる。	P_COMTIT02	0
+GFX_P_COMTIT03_T	肉	P_COMTIT03	0
+GFX_P_COMTIT03_E	Meat	P_COMTIT03	0
+GFX_P_COMTIT03_B	ハンティングで狩猟に成功した動物の肉は、自動的にファイヤーボックスの中で調理、保存される。狩猟した動物の種類によって、手に入る肉の数は異なる。食べると体力(H.P.)が回復する。	P_COMTIT03	0
+GFX_P_COMTIT04_T	ファイヤーボックス	P_COMTIT04	0
+GFX_P_COMTIT04_E	Portable Cooker	P_COMTIT04	0
+GFX_P_COMTIT04_B	GLOVOX社製の携帯用調理保存器具。ハンティングで狩猟した動物の肉を、食べられるように自動調理してくれる。ハンティング成功後、これを開ければ調理済みの肉が入っている。	P_COMTIT04	0
+GFX_P_COMTIT05_T	ショットガンの弾	P_COMTIT05	0
+GFX_P_COMTIT05_E	Shotgun Bullet	P_COMTIT05	0
+GFX_P_COMTIT05_B	ショットガンに装填する弾。発射されると多数の細かい弾に分裂し、広範囲にダメージを与えることができる。ショットガンの弾は、一箱6発の状態で箱に入っている。	P_COMTIT05	0
+GFX_P_COMTIT06_T	ハンドガンの弾	P_COMTIT06	0
+GFX_P_COMTIT06_E	Handgun Bullet	P_COMTIT06	0
+GFX_P_COMTIT06_B	ハンドガンに装填する弾。ハンドガンの弾は、一箱24発の状態で箱に入っている。	P_COMTIT06	0
+GFX_P_COMTIT07_T	ファーストエイド・スプレー(赤)	P_COMTIT07	0
+GFX_P_COMTIT07_E	Firstaid Spray(Red)	P_COMTIT07	0
+GFX_P_COMTIT07_B	MEDICLE社のスプレー式応急回復薬。容器をよく振った後、傷口に直接スプレーして殺菌消毒し、傷の回復を助ける。赤、黄、緑の3種類があり、赤は最大の「強力」な回復力を持つ。	P_COMTIT07	0
+GFX_P_COMTIT08_T	ファーストエイド・スプレー(黄)	P_COMTIT08	0
+GFX_P_COMTIT08_E	Firstaid Spray(Yellow)	P_COMTIT08	0
+GFX_P_COMTIT08_B	MEDICLE社のスプレー式応急回復薬。容器をよく振った後、傷口に直接スプレーして殺菌消毒し、傷の回復を助ける。赤、黄、緑の3種類があり、黄は「中程度」の回復力を持つ。	P_COMTIT08	0
+GFX_P_COMTIT09_T	ファーストエイド・スプレー(緑)	P_COMTIT09	0
+GFX_P_COMTIT09_E	Firstaid Spray(Green)	P_COMTIT09	0
+GFX_P_COMTIT09_B	MEDICLE社のスプレー式応急回復薬。容器をよく振った後、傷口に直接スプレーして殺菌消毒し、傷の回復を助ける。赤、黄、緑の3種類があり、緑は「軽度」の回復力を持つ。	P_COMTIT09	0
+GFX_P_COMTIT10_T	スノーモービルのかぎ	P_COMTIT10	0
+GFX_P_COMTIT10_E	Snow Mobile Key	P_COMTIT10	0
+GFX_P_COMTIT10_B	雪上を高速で移動できるスノーモービルのエンジンをスタートさせるための鍵。この鍵には、もう一つ別の鍵がチェーンされており、その形状から、持ち主の別の乗り物の鍵と思われる。	P_COMTIT10	0
+GFX_P_COMTIT11_T	棚の鍵	P_COMTIT11	0
+GFX_P_COMTIT11_E	Shelf Key	P_COMTIT11	0
+GFX_P_COMTIT11_B	石造りの山小屋内にある木の棚の鍵。武器となるグレネードが入っているため、モンスターに奪われないようにとキンバリーが鍵を閉めた。	P_COMTIT11	0
+GFX_P_COMTIT12_T	ラジオ	P_COMTIT12	0
+GFX_P_COMTIT12_E	Radio cassette recorder	P_COMTIT12	0
+GFX_P_COMTIT12_B	カセットテープ再生機能付きのラジオ・カセット・テープレコーダー。極寒の場所でも正常に作動するように作られた、YOKOI社製の寒冷地向け製品。品番SR-14M10。	P_COMTIT12	0
+GFX_P_COMTIT13_T	ステッキ	P_COMTIT13	0
+GFX_P_COMTIT13_E	Magic Stick	P_COMTIT13	0
+GFX_P_COMTIT13_B	石造りの山小屋にあった手品用の杖。仕掛けである筒の端に「Bob」という名前が書かれている。一見ただのステッキだが、ある操作をすると、カナダ国旗になるという簡単な手品ができるが、仕掛けが壊れている。	P_COMTIT13	0
+GFX_P_COMTIT14_T	Eカード	P_COMTIT14	0
+GFX_P_COMTIT14_E	E-Card	P_COMTIT14	0
+GFX_P_COMTIT14_B	TRUST社の電子金庫用カードキー。カードキーをしまっておく携帯ホルダーの裏には、ジェニーとおじいちゃんの写真が入っている。	P_COMTIT14	0
+GFX_P_COMTIT15_T	ハンドライト	P_COMTIT15	0
+GFX_P_COMTIT15_E	Flashlight	P_COMTIT15	0
+GFX_P_COMTIT15_B	LIGHT-IT社製の懐中電灯。単1電池2本で、連続4時間点灯できる他、ソーラパネルが単3ニッカド電池を自動的に充電する。型式LSL-200T。	P_COMTIT15	0
+GFX_P_COMTIT16_T	トランシーバー	P_COMTIT16	0
+GFX_P_COMTIT16_E	Transceiver	P_COMTIT16	0
+GFX_P_COMTIT16_B	SUGAM社製の寒冷地向け携帯無線器。同じグループに設定してある相手がスイッチングすると自動的に交信が開始される「グループモード」の採用により、緊急用製品としても使われる。単3電池3本で、68時間交信が可能。	P_COMTIT16	0
+GFX_P_COMTIT17_T	ガソリン	P_COMTIT17	0
+GFX_P_COMTIT17_E	Gas	P_COMTIT17	0
+GFX_P_COMTIT17_B	乗り物の動力機関である、ガソリン機関の燃料。スノーモービルを動かすために必要。	P_COMTIT17	0
+GFX_P_COMTIT18_T	地図A	P_COMTIT18	0
+GFX_P_COMTIT18_E	Map A	P_COMTIT18	0
+GFX_P_COMTIT18_B	幾つかの氷河と、カールトン川に囲まれた、ポートン地区の地図。BSトラベラーズ発行、縮尺は7千分の1程度の簡易版携帯用地図。以前の持ち主が付けたと思われる書き込みがある。	P_COMTIT18	0
+GFX_P_COMTIT19_T	小さな鍵	P_COMTIT19	0
+GFX_P_COMTIT19_E	Small Key	P_COMTIT19	0
+GFX_P_COMTIT19_B	キンバリーから預かった、小さな鍵。貯蔵庫のような建物に入るのに使う。	P_COMTIT19	0
+GFX_P_COMTIT20_T	火炎放射器	P_COMTIT20	0
+GFX_P_COMTIT20_E	Flame thtrower	P_COMTIT20	0
+GFX_P_COMTIT20_B	ケニーの観測所で手に入れた、ガソリンを主成分とする混合液を噴射させて点火し、強力な炎で対象物を燃やす、火炎放射器。寒冷地では、凍結したバルブなどのロックを開けることにも使われる。	P_COMTIT20	0
+GFX_P_COMTIT21_T	音符の鍵	P_COMTIT21	0
+GFX_P_COMTIT21_E	Note Key	P_COMTIT21	0
+GFX_P_COMTIT21_B	音楽家の家の2階で見つけた音符の形をした鍵。「マーサ&トム・ワーレン」と彫ってある。	P_COMTIT21	0
+GFX_P_COMTIT22_T	銀の鍵	P_COMTIT22	0
+GFX_P_COMTIT22_E	Silver Key	P_COMTIT22	0
+GFX_P_COMTIT22_B	宗教家が握っていた鍵。銀製で豪華な装飾がほどこされている。	P_COMTIT22	0
+GFX_P_COMTIT23_T	時限爆弾	P_COMTIT23	0
+GFX_P_COMTIT23_E	Time Bomb	P_COMTIT23	0
+GFX_P_COMTIT23_B	設定されたある時間が経過する、もしくは設定されたある時間になると自動的に爆発するような装置が付いた爆弾。	P_COMTIT23	0
+GFX_P_COMTWD00_T	【カナダ】	P_COMTWD00	0
+GFX_P_COMTWD00_E	Canada	P_COMTWD00	0
+GFX_P_COMTWD00_B	北アメリカ大陸北部にある連邦国家。自然の景観の美しさで有名だが、国土の多くは寒冷地帯に属し、北部は極寒の永久凍土となっている。ローラの乗った飛行機は、この上空で事故に遭い、墜落した。面積998万平方キロメートル、人口約2600(?)万人(1999年現在)。首都オタワ。	P_COMTWD00	0
+GFX_P_COMTWD01_T	【カナダ】	P_COMTWD01	0
+GFX_P_COMTWD01_E	Canada	P_COMTWD01	0
+GFX_P_COMTWD01_B	北アメリカ大陸北部にある連邦国家。自然の景観の美しさで有名だが、国土の多くは寒冷地帯に属し、北部は極寒の永久凍土となっている。ローラの乗った飛行機は、カナダの上空で事故に遭い、墜落した。面積998万平方km、首都オタワ。	P_COMTWD01	0
+GFX_P_COMTWD02_T	【キンバリー・フォックス】	P_COMTWD02	0
+GFX_P_COMTWD02_E	Kimberly Fox	P_COMTWD02	0
+GFX_P_COMTWD02_B	雪山で倒れていたローラとジェニーを救った黒人女性。彼女もまた、ローラと同じ飛行機に乗っていた。米国ニューヨーク州生まれ、33歳。	P_COMTWD02	0
+GFX_P_COMTWD03_T	【パーカー・ジャクソン】	P_COMTWD03	0
+GFX_P_COMTWD03_E	Parker Jackson	P_COMTWD03	0
+GFX_P_COMTWD03_B	ローラと同じ飛行機に乗っていた黒人男性。雪山を捜索中、人のいる気配のある山小屋を見つけ、モンスターに襲われていた、ローラとキンバリーを救った。米国ジョージア州生まれ、35歳。	P_COMTWD03	0
+GFX_P_COMTWD04_T	【モンスター】	P_COMTWD04	0
+GFX_P_COMTWD04_E	Mon,ster	P_COMTWD04	0
+GFX_P_COMTWD04_B	化け物、怪物の意。飛行機の乗客達の多くは、墜落後、まるで植物に侵されたような姿のモンスターへと変貌してしまった。何故、人々はモンスターと化してしまったのであろうか?血の色が緑であるということが、唯一の判断方法であるというが。	P_COMTWD04	0
+GFX_P_COMTWD05_T	【八日間】	P_COMTWD05	0
+GFX_P_COMTWD05_E	ln8days	P_COMTWD05	0
+GFX_P_COMTWD05_B	ローラの乗っていた飛行機が墜落したのが2000年の12月25日、キンバリーがローラを発見、救出したのが2001年の1月2日。八日間、ローラはどうやってこの雪の中を生き延びていたのだろうか。なお、ローラはさらに丸二日間眠り続け、1月4日に目を覚ました。	P_COMTWD05	0
+GFX_P_COMTWD06_T	【血の色】	P_COMTWD06	0
+GFX_P_COMTWD06_E		P_COMTWD06	0
+GFX_P_COMTWD06_B	人間の血の色は赤だが、モンスターに侵されてしまった人々の血は緑色である。血が緑というだけで、相手をモンスターであると判断してしまってよいのだろうか?いずれにせよ、血を流すまでは、その判断もつかない。	P_COMTWD06	0
+GFX_P_COMTWD07_T	【ジェニー】	P_COMTWD07	0
+GFX_P_COMTWD07_E		P_COMTWD07	0
+GFX_P_COMTWD07_B	雪の中、ローラと共に倒れていたところを、キンバリーに救けられたがどこかへいなくなってしまった。一体、どこにいってしまったのだろうか。ジェニーもまた、ローラと同じ飛行機に乗っていた。	P_COMTWD07	0
+GFX_P_COMTWD08_T	【兎】	P_COMTWD08	0
+GFX_P_COMTWD08_E		P_COMTWD08	0
+GFX_P_COMTWD08_B	ウサギ目の哺乳類の総称。耳が長く前脚は短く、後ろ脚が長い小動物。行動は敏捷、活発で、繁殖力がとても高い。極寒の大地では貴重な食料となる。	P_COMTWD08	0
+GFX_P_COMTWD09_T	【ファイヤーボックス】	P_COMTWD09	0
+GFX_P_COMTWD09_E	P()rtahlecooker	P_COMTWD09	0
+GFX_P_COMTWD09_B	ハンティングで捕った動物の肉を、食べられるように自動的に調理してくれる保存、調理器具。ハンティング成功後、これを開ければ調理済みの肉が入っている。GLOVOX社製。品番GV-CF61。	P_COMTWD09	0
+GFX_P_COMTWD10_T	【石造りの山小屋】	P_COMTWD10	0
+GFX_P_COMTWD10_E	Stonehut	P_COMTWD10	0
+GFX_P_COMTWD10_B	ローラが目覚めた山小屋から、北の方向に坂を登ったところに、小さな石造りの山小屋がある。地図を見れば、その場所が確認できる。	P_COMTWD10	0
+GFX_P_COMTWD11_T	【墜落した飛行機】	P_COMTWD11	0
+GFX_P_COMTWD11_E	Crashedatrplane	P_COMTWD11	0
+GFX_P_COMTWD11_B	ローラが搭乗していたPRAW AIR社の旅客機。カナダ上空、ノースウエスト準州付近で、小さな隕石のようなものと衝突し、墜落してしまった。ローラが目覚めた山小屋からは、ほぼ北の位置にあたる場所に墜落した。	P_COMTWD11	0
+GFX_P_COMTWD12_T	【棚の鍵】	P_COMTWD12	0
+GFX_P_COMTWD12_E	SheIfKey	P_COMTWD12	0
+GFX_P_COMTWD12_B	最初の山小屋からやや北に登ったところにある、石造りの山小屋内の棚の鍵。武器が入っているため、モンスターに奪われないようにと、キンバリーが鍵を閉めた。	P_COMTWD12	0
+GFX_P_COMTWD14_T	【ラジオ】	P_COMTWD14	0
+GFX_P_COMTWD14_E	Radiocassetterecorder	P_COMTWD14	0
+GFX_P_COMTWD14_B	石造りの山小屋で手に入れた、カセットテープ再生機能付きのラジオ・カセットテープ・レコーダー。極寒の場所でも、正常に作動するように作られた、YOKOI製の寒冷地向け製品。品番SR-14M10。	P_COMTWD14	0
+GFX_P_COMTWD15_T	【カウンティング・ザ・ローゼス】	P_COMTWD15	0
+GFX_P_COMTWD15_E		P_COMTWD15	0
+GFX_P_COMTWD15_B	キンバリーの詩による、美しいボサノヴァ曲のタイトル。キンバリーが31歳の時に書いた原詩「カウント・ザ・ローゼス」に曲と歌を付けたものが、この曲である。R&Eレコードから2001年の2月の発売を待つところだった。	P_COMTWD15	0
+GFX_P_COMTWD16_T	【詩人】	P_COMTWD16	0
+GFX_P_COMTWD16_E	Poct	P_COMTWD16	0
+GFX_P_COMTWD16_B	詩を作る、または解する人の意。キンバリーも詩人であった。悲しい過去を忘れるために、何千何百という数の詩を書いたというキンバリーは、詩人サラ・ホイットマンに見出され、1999年6月に詩集「ユニバース」を出版した。	P_COMTWD16	0
+GFX_P_COMTWD17_T	【詩】	P_COMTWD17	0
+GFX_P_COMTWD17_E	Poem	P_COMTWD17	0
+GFX_P_COMTWD17_B	文学の一部門で、事物についての感興や想像をリズムを持つ形式で叙述したもの。キンバリーは、詩を書くことによって自分の宇宙を表現し、生きることを見出した。	P_COMTWD17	0
+GFX_P_COMTWD18_T	【薔薇】	P_COMTWD18	0
+GFX_P_COMTWD18_E		P_COMTWD18	0
+GFX_P_COMTWD18_B	バラ科バラ属の観賞用植物の総称。花色は、黄、深紅、白など多彩。キンバリーの幻想の白い世界の中で美しく咲いていた様々な色の薔薇はキンバリーにとっての「生きる希望」の具象だったと言える。	P_COMTWD18	0
+GFX_P_COMTWD19_T	【宇宙】	P_COMTWD19	0
+GFX_P_COMTWD19_E		P_COMTWD19	0
+GFX_P_COMTWD19_B	全ての天体を含む空間を指す。万物を包括する空間、また限られた範囲の事物全体を指すこともある。キンバリーは詩によって、現実世界とは異なる、自分だけの宇宙を作りそれをよりどころとした。	P_COMTWD19	0
+GFX_P_COMTWD20_T	【スチュワーデス】	P_COMTWD20	0
+GFX_P_COMTWD20_E	Stewai•dess	P_COMTWD20	0
+GFX_P_COMTWD20_B	旅客機で乗客にサービスなどを行う女性客室乗務員。ローラが乗っていたPRAW AIR28便にも多くのスチュワーデスが搭乗していた。殆ど全てのスチュワーデスは死亡したと思われたが・・・。	P_COMTWD20	0
+GFX_P_COMTWD21_T	【スノーモービル】	P_COMTWD21	0
+GFX_P_COMTWD21_E		P_COMTWD21	0
+GFX_P_COMTWD21_B	雪の上でも安全、高速に移動できるように開発された、キャタピラ付のオートバイ型のそり。キンバリーはこれを発見したが、ガソリンが殆ど無いため、脱出するためには、ガソリンの発見が必要である。	P_COMTWD21	0
+GFX_P_COMTWD22_T	【ガソリン】	P_COMTWD22	0
+GFX_P_COMTWD22_E	Gas	P_COMTWD22	0
+GFX_P_COMTWD22_B	乗り物の動力機関である、ガソリン機関の燃料。石油製品。キンバリーはスノーモービルを発見したが、燃料が無くなってしまったため、スノーモービルで脱出するには、ガソリンの発見が必要である。	P_COMTWD22	0
+GFX_P_COMTWD23_T	【母、ルーシー】	P_COMTWD23	0
+GFX_P_COMTWD23_E	Mother,Lt1C、,	P_COMTWD23	0
+GFX_P_COMTWD23_B	ローラの母親、ルーシーを指す。ローラの母親の名前がルーシーであるということは、コンパクトに「ローラへ、母、ルーシーより」と書いてあることから判る。	P_COMTWD23	0
+GFX_P_COMTWD24_T	【クリスマス】	P_COMTWD24	0
+GFX_P_COMTWD24_E	Christ1i%iS	P_COMTWD24	0
+GFX_P_COMTWD24_B	12月25日に行う、イエス・キリストの降誕祭。家族や友人、恋人同士で、主に前日であるイブの夜から、この日が来るのを祝い、楽しむ。ジェニーのおじいちゃんは、この日に孫のジェニーと会い、一緒に祝うことを何よりの楽しみとしていた。	P_COMTWD24	0
+GFX_P_COMTWD25_T	【オーロラ】	P_COMTWD25	0
+GFX_P_COMTWD25_E	Aui•ora	P_COMTWD25	0
+GFX_P_COMTWD25_B	極地の空に、華麗に、壮大に舞う、太陽風と地球磁力の織りなす、光のカーテノ。古くからオーロラは人々に恐怖と畏敬の念を覚えさせており、人の亡霊や神の怒りと思われていた。語源は、ローマ神話の曙の女神である「アウロラ」から。	P_COMTWD25	0
+GFX_P_COMTWD26_T	【チェリーパイ】	P_COMTWD26	0
+GFX_P_COMTWD26_E	Cherrypie	P_COMTWD26	0
+GFX_P_COMTWD26_B	小麦粉とバターをこね、薄く折り重ねて伸ばし、チェリーの甘煮を包んで焼いた洋菓子。ジェニーの大好物であり、ジェニーのおじいちゃんの得意料理だった。	P_COMTWD26	0
+GFX_P_COMTWD27_T	【手品】	P_COMTWD27	0
+GFX_P_COMTWD27_E		P_COMTWD27	0
+GFX_P_COMTWD27_B	様々なしかけで、不思議な現象を起こす、雑芸の一つ。ジェニーのおじいちゃんは、ジェニーが小さい頃から、手品を披露し、ジェニーを楽しませていた。得意の手品は、懐から鳩が飛び出す鳩の手品。	P_COMTWD27	0
+GFX_P_COMTWD28_T	【採掘場】	P_COMTWD28	0
+GFX_P_COMTWD28_E	Miningcompany	P_COMTWD28	0
+GFX_P_COMTWD28_B	最初の山小屋から北東に位置する、タイレル社の、金を主とする有価鉱物の採掘場。タイレル社は、ノースウ工スト準州を主に、カナダに9つの採掘場を持っているが、採掘量が減っている、この場所を含む3つの採掘場を閉鎖する予定だった。	P_COMTWD28	0
+GFX_P_COMTWD29_T	【トレーラー】	P_COMTWD29	0
+GFX_P_COMTWD29_E	l'ruck	P_COMTWD29	0
+GFX_P_COMTWD29_B	牽引車によって、人員や荷物を運搬する大型の車両。採掘場の近くに停車していたことから、採掘した鉱物を運搬するためのものと思われる。	P_COMTWD29	0
+GFX_P_COMTWD30_T	【リンダ】	P_COMTWD30	0
+GFX_P_COMTWD30_E	Linda	P_COMTWD30	0
+GFX_P_COMTWD30_B	キンバリーが常用する、北の大地に採れるハーブを主な原料とする薬品。B&M社によって、現代病に対する向精神薬として1999年に発売された。服用すると活力が生じ、多幸感が訪れるが、弱い幻覚を伴うこともあるので危険であると言われている。	P_COMTWD30	0
+GFX_P_COMTWD31_T	【テロリスト】	P_COMTWD31	0
+GFX_P_COMTWD31_E		P_COMTWD31	0
+GFX_P_COMTWD31_B	テロリズムを奉ずる、テロ行為を行う者の意。ローラの乗っていた旅客機を襲った男達はテロリストと思われていたがどうやら別の目的によるものだという。	P_COMTWD31	0
+GFX_P_COMTWD32_T	【兄貴】	P_COMTWD32	0
+GFX_P_COMTWD32_E		P_COMTWD32	0
+GFX_P_COMTWD32_B	ローラが搭乗していた旅客機を襲った、テロリストだと思われていた、二人組の一人。ローラとキンバリーを最初の山小屋で襲った、モンスター化した男。パーカーによって撃たれたが、逃げられてしまった。	P_COMTWD32	0
+GFX_P_COMTWD33_T	【シャドウ】	P_COMTWD33	0
+GFX_P_COMTWD33_E	Shadow	P_COMTWD33	0
+GFX_P_COMTWD33_B	陰影の意。ユング心理学においては、シャドウとは、人格の抑圧され、嫌悪され認められなかった側面、暗い無意識の部分を言う。事故前、旅客機に搭乗していた魔術師のような男が「第ニの破壊の神、シャドウ」と言っていた。	P_COMTWD33	0
+GFX_P_COMTWD34_T	【魔術師】	P_COMTWD34	0
+GFX_P_COMTWD34_E		P_COMTWD34	0
+GFX_P_COMTWD34_B	魔術を行う者の意。ローラが搭乗していた旅客機にいた奇妙な男を指すが、男が魔術師であるか否かはわからない。	P_COMTWD34	0
+GFX_P_COMTWD35_T	【ビジョン】	P_COMTWD35	0
+GFX_P_COMTWD35_E	Visiot1	P_COMTWD35	0
+GFX_P_COMTWD35_B	視覚、幻影の意。心に描く、または描かれる幻影のことを言う。	P_COMTWD35	0
+GFX_P_COMTWD36_T	【クローン】	P_COMTWD36	0
+GFX_P_COMTWD36_E	Clone	P_COMTWD36	0
+GFX_P_COMTWD36_B	一個の細胞から無性生殖的に増殖した、生物。まるでコピーのように、元の生物と遺伝子組成が完全に等しいため、外見は酷似する。語源は、ギリシア語の「植物の小枝」から。	P_COMTWD36	0
+GFX_P_COMTWD37_T	【DNA】	P_COMTWD37	0
+GFX_P_COMTWD37_E	【DNA】 I)NA	P_COMTWD37	0
+GFX_P_COMTWD37_B	遺伝子を含んだ、二重螺旋の構造をした、生命の設計図。ヒトの場合約30億対の情報を持つ。遺伝子にあたる部分はそのうちのわずかであり、他はジャンクと呼ばれるが、原始生物にはジャンク部分が見あたらないため、その部分がヒトが進化してきた痕跡とも言える。	P_COMTWD37	0
+GFX_P_COMTWD38_T	【カニバリズム】	P_COMTWD38	0
+GFX_P_COMTWD38_E	Cann1balism	P_COMTWD38	0
+GFX_P_COMTWD38_B	人肉を食うこと、またその風習。	P_COMTWD38	0
+GFX_P_COMTWD39_T	【コンパクト】	P_COMTWD39	0
+GFX_P_COMTWD39_E		P_COMTWD39	0
+GFX_P_COMTWD39_B	鏡付きの携帯用化粧容器。ローラは母からもらった、このコンパクトを、雪の中で倒れていたときも大切に持っていた。コンパクトの表面には「ローラへ、母、ルーシーより」と書いてある。	P_COMTWD39	0
+GFX_P_COMTWD40_T	【貯蔵庫】	P_COMTWD40	0
+GFX_P_COMTWD40_E	Storehouse	P_COMTWD40	0
+GFX_P_COMTWD40_B	山小屋の近くに、貯蔵庫のような、外に黄色いライトが灯っている建物がある。中は荒らされており、奥に地下室への入り口のようなものがある。	P_COMTWD40	0
+GFX_P_COMTWD41_T	【地下室への入り口】	P_COMTWD41	0
+GFX_P_COMTWD41_E	D00「ofaccllar	P_COMTWD41	0
+GFX_P_COMTWD41_B	貯蔵庫の中に、地下室への入り口のようなものがあるが、固くて開かないらしい。何か開ける手段はないだろうか。	P_COMTWD41	0
+GFX_P_COMTWD42_T	【マッド・サイエンティスト】	P_COMTWD42	0
+GFX_P_COMTWD42_E		P_COMTWD42	0
+GFX_P_COMTWD42_B	狂った科学者の意。人に理解されにくい研究や実験を行う科学者のことをそう呼ぶ。人に理解されないだけで、結果、偉大な発明や発見をする者もいるが、単に人道に外れた、危険な研究や実験を目的にしている者も多い。	P_COMTWD42	0
+GFX_P_COMTWD43_T	【ハーブ】	P_COMTWD43	0
+GFX_P_COMTWD43_E	llerl'	P_COMTWD43	0
+GFX_P_COMTWD43_B	薬草、また香味料となる草の総称。植物の人間に与える影響、効果は幅広く、病気を治癒するものから、精神に影響するもの、死に至らすものまであり、古くからその効果は幅広く研究されている。	P_COMTWD43	0
+GFX_P_COMTWD44_T	【日食】	P_COMTWD44	0
+GFX_P_COMTWD44_E	Eclipseofthesun	P_COMTWD44	0
+GFX_P_COMTWD44_B	月が太陽と地球の間に位置し、太陽光線を遮る現象。大昔、日食は、不気味な現象と畏れられており、世界各地に日食に関する様々な民話がある。また、中国では皇帝が権威を示したり、コロンプスは原住民を驚かすのにこの現象を利用した。	P_COMTWD44	0
+GFX_P_COMTWD45_T	【日時計】	P_COMTWD45	0
+GFX_P_COMTWD45_E	Sundial	P_COMTWD45	0
+GFX_P_COMTWD45_B	太陽光線によってできた針の影の位置によって時刻を知る時計。	P_COMTWD45	0
+GFX_P_COMTWD46_T	【ストーンヘンジ】	P_COMTWD46	0
+GFX_P_COMTWD46_E	Stonehenge	P_COMTWD46	0
+GFX_P_COMTWD46_B	イギリス南部のソールズベリ平原にある、紀元前2000年頃に作られた遺跡。外側の円周上にある穴を結んだ方向が、当時の日の出、日の入りであったことから、日食の予測に使われたのではないかと言われている。	P_COMTWD46	0
+GFX_P_COMTWD47_T	【隕石】	P_COMTWD47	0
+GFX_P_COMTWD47_E		P_COMTWD47	0
+GFX_P_COMTWD47_B	宇宙空間から地球上に落下した物体で、普通、大きな流星の燃え残りである。ローラが搭乗していた旅客機に衝突した隕石は、その後、この北の大地に落ちたということだが、それが、人々がモンスター化したことと関係があるのだろうか。	P_COMTWD47	0
+GFX_P_COMTWD48_T	【FBI】	P_COMTWD48	0
+GFX_P_COMTWD48_E		P_COMTWD48	0
+GFX_P_COMTWD48_B	米国連邦捜査局の略称。1908年に創設された、捜査、調査逮捕などを目的とした、米国司法省内の一部局。	P_COMTWD48	0
+GFX_P_COMTWD49_T	【宇宙人】	P_COMTWD49	0
+GFX_P_COMTWD49_E	AIicn	P_COMTWD49	0
+GFX_P_COMTWD49_B	地球外知的生命体を指す。地球以外で、即ち人類以外に知的生命体は存在するか否かは、古くから研究、調査されてきたが、未だ謎である。宇宙人という存在は、人々の想像力を奮起させ、様々な小説、映画などを創出した。	P_COMTWD49	0
+GFX_P_COMTWD50_T	【神様】	P_COMTWD50	0
+GFX_P_COMTWD50_E	God	P_COMTWD50	0
+GFX_P_COMTWD50_B	人類を超越した威力を持つ存在という意味たが、多くはキリスト教による、宇宙を創造し支配する全知全能の絶対者という意味で用いられる。「神」という存在は、太古から多くの宗教で崇拝され、人々のよりどころとされる対象である。	P_COMTWD50	0
+GFX_P_COMTWD51_T	【地球】	P_COMTWD51	0
+GFX_P_COMTWD51_E		P_COMTWD51	0
+GFX_P_COMTWD51_B	私たちの住む惑星。約46億年前に誕生した、太陽系第三惑星。赤道半径6378km、太陽から約1億4960万kmの距離にある。約365日で太陽を周り、約24時間で自転する。	P_COMTWD51	0
+GFX_P_COMTWD52_T	【CETI】	P_COMTWD52	0
+GFX_P_COMTWD52_E	【CETI) CEIT	P_COMTWD52	0
+GFX_P_COMTWD52_B	地球外知的生命と接触を図ることを主な目的とする計画とその団体名。主な活動は、電波望遠鏡を用いて、地球外文明からの電波信号を探るというものだが、地上からのレーダーや放送などの電波、人工衛星による電波の反射など、計画を妨げる要素は日々増大している。	P_COMTWD52	0
+GFX_P_COMTWD53_T	【UFO】	P_COMTWD53	0
+GFX_P_COMTWD53_E	【UFO】 I.IFO	P_COMTWD53	0
+GFX_P_COMTWD53_B	未確認飛行物体。空飛ぶ円盤。主に、宇宙人が乗る宇宙船を指してそう呼ばれる。また、太古神代の息吹に触れるとき突如として「天空浮舟」(アメノウキフネ)を見るという無意識の心理状態が生じると言われ、ユングによれば、普遍的な体験であるという。	P_COMTWD53	0
+GFX_P_COMTWD54_T	【6500万年前の絶滅】	P_COMTWD54	0
+GFX_P_COMTWD54_E	Extinct1011　dinosaurs	P_COMTWD54	0
+GFX_P_COMTWD54_B	恐竜は、今から約6500万年前に起こった、隕石の衝突を原因とする環境異変によって絶滅したと言われている。隕石による環境異変は、酸性雨、オゾン層や熱帯雨林の破壊、温暖化などだが、人類もまた一万年かけて、同じ問題を起こしていると言える。	P_COMTWD54	0
+GFX_P_COMTWD55_T	【恐竜】	P_COMTWD55	0
+GFX_P_COMTWD55_E		P_COMTWD55	0
+GFX_P_COMTWD55_B	中生代の三畳紀に出現し、白亜紀末まで、1億6000万年もの間にわたって地上を支配した爬虫類に属する生物。体の下にまっすぐ足を伸ばして歩くことをその特徴とする。化石によって、その存在と様々な種、その生息時期が確認される。	P_COMTWD55	0
+GFX_P_COMTWD56_T	【ユカタン半島】	P_COMTWD56	0
+GFX_P_COMTWD56_E	Yucatanl)eninsula	P_COMTWD56	0
+GFX_P_COMTWD56_B	メキシコ合衆国ユカタン州にある、メキシコ湾入口に突き出す半島。その半島にあるチクチュルブ村の地下深くに超巨大なクレーターが発見され、そのクレーターが6500万年前に恐竜を絶滅させた原因である隕石の衝突によってできたものであると言われている。	P_COMTWD56	0
+GFX_P_COMTWD57_T	【破壊の神】	P_COMTWD57	0
+GFX_P_COMTWD57_E	GOdOfdestruction	P_COMTWD57	0
+GFX_P_COMTWD57_B	ローラが搭乗した飛行機に乗っていた、魔術師のような男が水晶を見つめ、呪文のように繰り返し唱えていた言葉。男は「第ニの破壊の神」と言っていたが、第ニとは何を指すのだろうか。そして、その第一とは。	P_COMTWD57	0
+GFX_P_COMTWD58_T	【人類】	P_COMTWD58	0
+GFX_P_COMTWD58_E		P_COMTWD58	0
+GFX_P_COMTWD58_B	私たちのこと。人類は農耕牧畜という、食料を自ら生産する技術を選択したことによって、地球システムである、生物圏から抜けだし「人間圏」を約1万年前に誕生させた。また、人類には欲望という大脳皮質の固有の機能がある。	P_COMTWD58	0
+GFX_P_COMTWD59_T	【この曲】	P_COMTWD59	0
+GFX_P_COMTWD59_E		P_COMTWD59	0
+GFX_P_COMTWD59_B	音楽家の家の二階に住む男の指すこの曲とは、モーツァルト作曲の有名な「トルコ行進曲」であるということが、扉越しに聞こえるピアノの演奏で判る。シ、ラ、ソ#、ラ、ド、で始まる軽快なメロディで有名。ピアノ・ソナタ第11番第3楽章。	P_COMTWD59	0
+GFX_P_COMTWD60_T	【予言の書】	P_COMTWD60	0
+GFX_P_COMTWD60_E	Bookofpropjccies	P_COMTWD60	0
+GFX_P_COMTWD60_B	未来の物事を推測して書かれた書物を指して言う。宗教家が読んでいる予言の書は、ウイリアム・ナイフによって書かれた「天知命書」という、一章が十詩で十章からなる詩集である。完全版は1785年に出版された。	P_COMTWD60	0
+GFX_P_COMTWD61_T	【ウイリアム・ナイフ】	P_COMTWD61	0
+GFX_P_COMTWD61_E	WilliamKnife	P_COMTWD61	0
+GFX_P_COMTWD61_B	1728年に生まれた、フランスの詩人であり予言者。リーディングではなく、霊感と天文計算から成り立つ予言をする。1789年のフランス革命の予言が有名だが、最後の予言である、自らの死も、ギロチンにかけられることで1798年に成就した。	P_COMTWD61	0
+GFX_P_COMTWD62_T	【デスマウンテン】	P_COMTWD62	0
+GFX_P_COMTWD62_E	DeathS•10untain	P_COMTWD62	0
+GFX_P_COMTWD62_B	永きに渡ってこの土地の人々に畏怖されていた北の山の俗称。古くから、太陽神を呑み込もうとする魔神が住むと畏れられ、この山にまつわる民話が多く存在する。ローラが搭乗していた旅客機に衝突した隕石は、この北の山へ落ちた。	P_COMTWD62	0
+GFX_P_COMTWD63_T	【トム】	P_COMTWD63	0
+GFX_P_COMTWD63_E		P_COMTWD63	0
+GFX_P_COMTWD63_B	音楽家の家の二階にいる男の名前。その母親であるマーサは、少し離れた小さな家に住んでいる。母親による異常なまでのピアノの特訓によって、精神に異常を来してしまった。	P_COMTWD63	0
+GFX_P_COMTWD64_T	【ピアノ】	P_COMTWD64	0
+GFX_P_COMTWD64_E		P_COMTWD64	0
+GFX_P_COMTWD64_B	1709年に考案された鍵盤楽器で、鍵盤を指先で打つと、ハンマーが金属弦を叩き発音する。「ピアノの演奏においても、生物学と同様に個体は集団の発展段階を繰り返す」とハロルド・ジョーンバーグは、その成熟課程と生物の進化を上手に表現した。	P_COMTWD64	0
+GFX_P_COMTWD65_T	【神経】	P_COMTWD65	0
+GFX_P_COMTWD65_E	Ncrvc	P_COMTWD65	0
+GFX_P_COMTWD65_B	神経細胞と神経線維から成る、中枢の興奮を体の各部に伝導し、また体の各部からの刺激を中枢に伝導する経路。神経がささくれだつとは、弱い刺激に対しても敏感に感応してしまう、神経系統の不安定な状態にある、神経過敏のことを指す。	P_COMTWD65	0
+GFX_P_COMTWD66_T	【本能】	P_COMTWD66	0
+GFX_P_COMTWD66_E	lnstinct	P_COMTWD66	0
+GFX_P_COMTWD66_B	動物が生まれつき持っている、生得的な性能。人間の場合、現代社会では、それを理性の下に隠しているが、何かの影響で本能がむきだしになると、例えば暴力など、異常とも思われる行動をとることがある。	P_COMTWD66	0
+GFX_P_COMTWD67_T	【スープ】	P_COMTWD67	0
+GFX_P_COMTWD67_E	Soup	P_COMTWD67	0
+GFX_P_COMTWD67_B	一軒家に住むマーサおばさんが出してくれるスープで、これを飲むと体力が回復する。薄味のトマト・ソースのスープは、じっくり煮込んだトマト・ソースに松の実とレーズンの味が微妙に溶け合っている。	P_COMTWD67	0
+GFX_P_COMTWD68_T	【二階の男】	P_COMTWD68	0
+GFX_P_COMTWD68_E		P_COMTWD68	0
+GFX_P_COMTWD68_B	一軒家に住む女性の息子である、トムのこと。ピアノの練習に集中するため、決して部屋の扉を開けることがなかったが、いなくなってしまった。	P_COMTWD68	0
+GFX_P_COMTWD69_T	【蝶】	P_COMTWD69	0
+GFX_P_COMTWD69_E	Butterfly	P_COMTWD69	0
+GFX_P_COMTWD69_B	ガを除くチョウ目の昆虫の総称。鱗粉と鱗毛による美しい色彩の羽を持つ。毛虫である幼虫から、さなぎ、成虫となる。種類はきわめて多く、その様々な羽の模様は、遺伝子の豊かな可能性と驚異を感じさせる。	P_COMTWD69	0
+GFX_P_COMTWD70_T	【北の石橋】	P_COMTWD70	0
+GFX_P_COMTWD70_E	Stone　onthenorthside	P_COMTWD70	0
+GFX_P_COMTWD70_B	遠く北にある、石で出来た橋。地図を手に入れていれば、場所が確認出来る。門が閉まっていて、開きそうにないが、ダイナマイトでもあれば、爆破できるとパーカーは言う。	P_COMTWD70	0
+GFX_P_COMTWD71_T	【ダイナマイト】	P_COMTWD71	0
+GFX_P_COMTWD71_E	Dynamite	P_COMTWD71	0
+GFX_P_COMTWD71_B	ニトログリセリンを基材とした、爆薬。1866年にノーベルが発明した。	P_COMTWD71	0
+GFX_P_COMTWD72_T	【アンテナ】	P_COMTWD72	0
+GFX_P_COMTWD72_E	Antenna	P_COMTWD72	0
+GFX_P_COMTWD72_B	地球外文明からの電波信号を探るための、電波望遠鏡を指している。	P_COMTWD72	0
+GFX_P_COMTWD73_T	【電波】	P_COMTWD73	0
+GFX_P_COMTWD73_E		P_COMTWD73	0
+GFX_P_COMTWD73_B	地球上を飛び交う電波は、天体から地球に来る「自然電波」と、放送局や航空機などを発信源とする「人工電波」の2通りに分けられる。そのどちらでもない「宇宙からの非自然電波」を捕らえることがCETIの目的であったが、謎の電波をこの北の大地の方角から捕らえていた。	P_COMTWD73	0
+GFX_P_COMTWD74_T	【時限爆弾】	P_COMTWD74	0
+GFX_P_COMTWD74_E	limebomb	P_COMTWD74	0
+GFX_P_COMTWD74_B	設定された時間が経過する、もしくは設定された時間になると自動的に爆発するような装置が付いた爆弾。この時限爆弾によって、パーカーは北の石橋が破壊できると考える。	P_COMTWD74	0
+GFX_P_COMTWD75_T	【形見】	P_COMTWD75	0
+GFX_P_COMTWD75_E	MementO	P_COMTWD75	0
+GFX_P_COMTWD75_B	死んだ人を思い出す道品。パーカーが子供の頃に心臓病によって他界したパーカーの母親は、ジョージア州に移民するときに、パーカーの祖母から「希望を忘れないように」と譲り受けたこのネックレスをその時まで大切に身につけていた。	P_COMTWD75	0
+GFX_P_COMTWD76_T	【核】	P_COMTWD76	0
+GFX_P_COMTWD76_E		P_COMTWD76	0
+GFX_P_COMTWD76_B	核エネルギーの略。核分裂や核融合の際、放出されるエネルギーであり、化学反応によって放出されるエネルギーに比べ、はるかに大きい。原子力発電、核爆弾、原子力ロケットなど、様々な用途を持つエネルギー。	P_COMTWD76	0
+GFX_P_COMTWD77_T	【爆弾】	P_COMTWD77	0
+GFX_P_COMTWD77_E	B(.)Tnb	P_COMTWD77	0
+GFX_P_COMTWD77_B	大量破壊兵器である核爆弾を指す。原子爆弾の発明者オッペンハイマーは最初の核爆発を目撃した時、脳裡を「バガヴァッド・ギータ」からの二行「我は死、世界の破壊者となれり／滅亡の時を我は待てり」という神の言葉がよぎったという。	P_COMTWD77	0
+GFX_P_COMTWD78_T	【ロケット】	P_COMTWD78	0
+GFX_P_COMTWD78_E	Rocket	P_COMTWD78	0
+GFX_P_COMTWD78_B	機体内に貯えた推進剤を燃焼、噴出し、その反作用で推力を得る装置。原子力ロケットは、液体水素などを高温に熱し、噴出することで、光速の3万分の1に匹敵する噴出速度を出すことが出来る。宇宙での原子炉使用による、原子力発電推進システムも研究されている。	P_COMTWD78	0
+GFX_P_COMTWD79_T	【精神治療】	P_COMTWD79	0
+GFX_P_COMTWD79_E	MentaIllealtng	P_COMTWD79	0
+GFX_P_COMTWD79_B	精神機能の障害を持つ患者を治療すること。精神に作用するドラッグによる精神治療は、ストレス障害、トラウマなどを解放する事を目的とし、1960年代に規制されるまで、LSDなどを用いて多く行われていた。	P_COMTWD79	0
+GFX_P_COMTWD80_T	【ルーシー・パートン研究所】	P_COMTWD80	0
+GFX_P_COMTWD80_E		P_COMTWD80	0
+GFX_P_COMTWD80_B	LPL社による、技術研究施設を含む本部施設。1971年にウルトラマリン・シティに移設された。1981年以降は、合衆国内の別法人によってショウルームのみ運営されていたが、現在は全ての施設が閉鎖されている。	P_COMTWD80	0
+GFX_P_COMTWD81_T	【LPL社】	P_COMTWD81	0
+GFX_P_COMTWD81_E	LPLco.	P_COMTWD81	0
+GFX_P_COMTWD81_B	1963年にパートン・ファミリーによって設立された、分子生物学、主に道伝子工学、クローン技術の研究を主な目的とする法人。	P_COMTWD81	0
+GFX_P_COMTWD82_T	【ルーシー・パートン博士】	P_COMTWD82	0
+GFX_P_COMTWD82_E		P_COMTWD82	0
+GFX_P_COMTWD82_B	LPL社代表、ルーシー・パートン研究所所長。1932年にイリノイ州で生まれる。マンモスの体細胞クローニングの研究で有名。1973年に研究中の事故によって他界した。	P_COMTWD82	0
+GFX_P_COMTWD83_T	【分子生物学】	P_COMTWD83	0
+GFX_P_COMTWD83_E	MOIecularbiolog、	P_COMTWD83	0
+GFX_P_COMTWD83_B	生命現象を分子的側面から解明する生物学。遺伝現象に関わる、核酸や蛋白質を分子的に研究する、分子遺伝学がこの分野の主軸である。	P_COMTWD83	0
+GFX_P_COMTWD84_T	【遺伝子工学】	P_COMTWD84	0
+GFX_P_COMTWD84_E	Geneticengineering	P_COMTWD84	0
+GFX_P_COMTWD84_B	生物、または細胞に対して遺伝子操作を施し、増殖させる工学。物質生産などの工業技術に応用する学問。	P_COMTWD84	0
+GFX_P_COMTWD85_T	【品種改良】	P_COMTWD85	0
+GFX_P_COMTWD85_E		P_COMTWD85	0
+GFX_P_COMTWD85_B	生物の遺伝的性質を改良し、目的にそった品種を作り出すこと。通常、系統分離や交雑などによって行われるが、LPL社では遺伝子工学を用いて行われていた。なお、世界の遺伝子組み替え作物の作付面積は1996年には170万haだったが、1998年は2780万haにもなる。	P_COMTWD85	0
+GFX_P_COMTWD86_T	【イリノイ州】	P_COMTWD86	0
+GFX_P_COMTWD86_E	Stateoflllinois	P_COMTWD86	0
+GFX_P_COMTWD86_B	アメリカ合衆国中部の州。州都はスプリングフィールド。アメリカ第三の都市であるシカゴには約三百万人が住んでいる。豊かな緑と水に恵まれた平野には、とうもろこし畑などの農地が広がる。	P_COMTWD86	0
+GFX_P_COMTWD87_T	【氷漬けのマンモス】	P_COMTWD87	0
+GFX_P_COMTWD87_E	yrozenmammoth	P_COMTWD87	0
+GFX_P_COMTWD87_B	絶滅したマンモスの現代への再生はいずれの方法にせよ、壊れていないゲノムを必要とするため、新鮮な状態で保存されている、永久凍土に眠る氷漬けのマンモスの発見が必要となる。	P_COMTWD87	0
+GFX_P_COMTWD88_T	【マンモス】	P_COMTWD88	0
+GFX_P_COMTWD88_E	mammotll	P_COMTWD88	0
+GFX_P_COMTWD88_B	肩高最大4mの巨大な牙を持つ、ゾウ目の哺乳動物。約40万年前に登場し、約1万年前の氷河期の終わりごろ、絶滅したと考えられている。絶滅の原因は、地球の温暖化などによる環境の変化や、人間による乱獲など様々な説がある。	P_COMTWD88	0
+GFX_P_COMTWD89_T	【体細胞クローニング】	P_COMTWD89	0
+GFX_P_COMTWD89_E		P_COMTWD89	0
+GFX_P_COMTWD89_B	受精卵クローンでは両親の形質を半分ずつ受け継くため、複製とは言えなかったが、体細胞クローニングでは一つの細胞だけを元にし、その全能性を快復させ、仮親の胎内で誕生させるため、体細胞を提供した親と全く同じクローンが誕生する。クローン羊ドリーが有名。	P_COMTWD89	0
+GFX_P_COMTWD90_T	【マンモスの再生】	P_COMTWD90	0
+GFX_P_COMTWD90_E		P_COMTWD90	0
+GFX_P_COMTWD90_B	マンモスの再生は、精子のゲノムを使う顕微受精を繰り返す方法と、体細胞内のゲノムを使うクローン技術による方法がある。体細胞核内のゲノムは壊れやすいが精子のゲノムは周囲に細胞質がないため壊れにくいので、現在では顕微受精による方法が主となっている。	P_COMTWD90	0
+GFX_P_COMTWD91_T	【ゲノム】	P_COMTWD91	0
+GFX_P_COMTWD91_E		P_COMTWD91	0
+GFX_P_COMTWD91_B	ある生物に必要な遺伝情報が全てそろった染色体の集合のこと。卵子や精子には1つずつ、体細胞には2つずつ存在する。私たち、ヒトのゲノムは約30億もの塩基対から成り立っている。ヒトの遺伝情報を全て解読しようとするヒトゲノム計画が進行中。	P_COMTWD91	0
+GFX_P_COMTWD92_T	【スィロ】	P_COMTWD92	0
+GFX_P_COMTWD92_E		P_COMTWD92	0
+GFX_P_COMTWD92_B	ルーシー・パートン博士の死後、太古の羽の生えた人間を現代に蘇らせることを目的に政府によって作られた、博士の頭脳と意思を移した大型のマザー・コンピューターを含む、そのシステム、また設備の名称。「14番目の論証」という意味で名付けられた。	P_COMTWD92	0
+GFX_P_COMTWP00_T	サブマシンガン	P_COMTWP00	0
+GFX_P_COMTWP00_E		P_COMTWP00	0
+GFX_P_COMTWP00_B	短機関銃。引き金を引くと、弾が自動的に連射される。命中精度がやや低く、弾自体の威力も小さいが、毎分500発以上の弾を連射できるので、近距離の戦闘では強力な武器となる。弾数制限なし。	P_COMTWP00	0
+GFX_P_COMTWP01_T	サブマシンガン	P_COMTWP01	0
+GFX_P_COMTWP01_E	S1.lb	P_COMTWP01	0
+GFX_P_COMTWP01_B	引き金を引くと、弾が自動的に連射される。命中精度がやや低く、弾自体の威力も小さいが、連射ができるため、近距離の戦闘では強力な火器となる。弾数制限なし。	P_COMTWP01	0
+GFX_P_COMTWP02_T	サブマシンガン(強)	P_COMTWP02	0
+GFX_P_COMTWP02_E	Macl)inegun<+)	P_COMTWP02	0
+GFX_P_COMTWP02_B	より強力な短機関銃。アサルトライフルのシステムをサプマシンガン用に改良したもので、クロースドボルトローラーロッキングシステムを採用し、命中精度を格段に向上させている。弾数制限なし。	P_COMTWP02	0
+GFX_P_COMTWP03_T	グレネード	P_COMTWP03	0
+GFX_P_COMTWP03_E	Grenade	P_COMTWP03	0
+GFX_P_COMTWP03_B	手榴弾。安全ピンを抜いて投げ、着弾すると爆発する、近接戦用の武器。一度に複数の敵に対し、大きなダメージを与えることができる。	P_COMTWP03	0
+GFX_P_COMTWP04_T	ショットガン	P_COMTWP04	0
+GFX_P_COMTWP04_E	ShQtgun	P_COMTWP04	0
+GFX_P_COMTWP04_B	散弾銃。発射すると、散弾によって比較的広範囲にダメージを与える。弾数制限あり。	P_COMTWP04	0
+GFX_P_COMTWP05_T	ハンドガン	P_COMTWP05	0
+GFX_P_COMTWP05_E		P_COMTWP05	0
+GFX_P_COMTWP05_B	レーザーサイトが付いたピストル。レーザースコープが付いており、自動的に照準を合わせてくれるので、自分で照準を合わせる必要がなく、簡単に攻撃が出来る。弾数制限あり。	P_COMTWP05	0
+GFX_Q_I31PROBLEM_000_00	地球	Q_I31PROBLEM_000	33
+GFX_Q_I31PROBLEM_000_01	約46億年前に誕生した、太陽系第三惑星	Q_I31PROBLEM_000	160
+GFX_Q_I31PROBLEM_000_02	赤道半径6378km、極半径6357km	Q_I31PROBLEM_000	225
+GFX_Q_I31PROBLEM_000_03	太陽から約1億4960万kmの距離にある	Q_I31PROBLEM_000	289
+GFX_Q_I31PROBLEM_000_04	約365日で太陽を周り、約24時間で自転する	Q_I31PROBLEM_000	353
+GFX_Q_I31PROBLEM_000_05	表面に液体の水をたたえた海が存在する、唯一の惑星	Q_I31PROBLEM_000	417
+GFX_Q_I31PROBLEM_000_06	1999年の推定世界人口	Q_I31PROBLEM_000	481
+GFX_Q_I31PROBLEM_000_07	約60億人	Q_I31PROBLEM_000	609
+GFX_Q_I31PROBLEM_000_08	1998年の年間人口増加数	Q_I31PROBLEM_000	673
+GFX_Q_I31PROBLEM_000_09	約7800万人	Q_I31PROBLEM_000	801
+GFX_Q_I31PROBLEM_000_10	予測される2100年の世界人口	Q_I31PROBLEM_000	865
+GFX_Q_I31PROBLEM_000_11	約104億人	Q_I31PROBLEM_000	993
+GFX_Q_I31PROBLEM_001_00	世界のHIV感染者の数	Q_I31PROBLEM_001	33
+GFX_Q_I31PROBLEM_001_01	1980年約10万人、1998年約3300万人	Q_I31PROBLEM_001	161
+GFX_Q_I31PROBLEM_001_02	1998年に世界で新たにHIVに感染した人の数	Q_I31PROBLEM_001	225
+GFX_Q_I31PROBLEM_001_03	推定580万人	Q_I31PROBLEM_001	353
+GFX_Q_I31PROBLEM_001_04	1998年の世界のエイズによる死亡者数	Q_I31PROBLEM_001	416
+GFX_Q_I31PROBLEM_001_05	約250万人	Q_I31PROBLEM_001	545
+GFX_Q_I31PROBLEM_001_06	世界で飢え、栄養不良にあたる人の数(1998年調べ)	Q_I31PROBLEM_001	609
+GFX_Q_I31PROBLEM_001_07	約8億3000万人	Q_I31PROBLEM_001	737
+GFX_Q_I31PROBLEM_001_08	世界で読み書きの出来ない人の数(1998年調べ)	Q_I31PROBLEM_001	801
+GFX_Q_I31PROBLEM_001_09	約10億人	Q_I31PROBLEM_001	929
+GFX_Q_I31PROBLEM_002_00	世界で電気のない生活を送っている人の数(1998年調べ)	Q_I31PROBLEM_002	32
+GFX_Q_I31PROBLEM_002_01	約20億人	Q_I31PROBLEM_002	161
+GFX_Q_I31PROBLEM_002_02	毎日、栄養不良や関連する疾患によって	Q_I31PROBLEM_002	225
+GFX_Q_I31PROBLEM_002_03	死亡する子供の数(1998年調べ)	Q_I31PROBLEM_002	289
+GFX_Q_I31PROBLEM_002_04	約1万9000人	Q_I31PROBLEM_002	417
+GFX_Q_I31PROBLEM_002_05	平均寿命	Q_I31PROBLEM_002	481
+GFX_Q_I31PROBLEM_002_06	1900年約35歳、1997年約67歳	Q_I31PROBLEM_002	609
+GFX_Q_I31PROBLEM_002_07	1980年から15年間で失われた森林の面積	Q_I31PROBLEM_002	673
+GFX_Q_I31PROBLEM_002_08	約200万平方km	Q_I31PROBLEM_002	801
+GFX_Q_I31PROBLEM_002_09	世界の地表の年間平均気温	Q_I31PROBLEM_002	865
+GFX_Q_I31PROBLEM_002_10	1950年13.84度、1997年14.4度	Q_I31PROBLEM_002	993
+GFX_Q_I31PROBLEM_003_00	大気中の二酸化炭素濃度	Q_I31PROBLEM_003	33
+GFX_Q_I31PROBLEM_003_01	1960年316.8ppm、1997年363.8ppm	Q_I31PROBLEM_003	161
+GFX_Q_I31PROBLEM_003_02	絶滅の危機にある植物の種(1997年調べ)	Q_I31PROBLEM_003	225
+GFX_Q_I31PROBLEM_003_03	約14%	Q_I31PROBLEM_003	353
+GFX_Q_I31PROBLEM_003_04	絶滅の危機にある淡水魚と海水魚を含む	Q_I31PROBLEM_003	417
+GFX_Q_I31PROBLEM_003_05	魚類の種(1997年調べ)	Q_I31PROBLEM_003	481
+GFX_Q_I31PROBLEM_003_06	約33%	Q_I31PROBLEM_003	609
+GFX_Q_I31PROBLEM_003_07	絶滅の危機にある鳥類の種(1997年調べ)	Q_I31PROBLEM_003	673
+GFX_Q_I31PROBLEM_003_08	約11%	Q_I31PROBLEM_003	801
+GFX_Q_I31PROBLEM_003_09	絶滅の危機にある哺乳類の種(1997年調べ)	Q_I31PROBLEM_003	865
+GFX_Q_I31PROBLEM_003_10	約11%	Q_I31PROBLEM_003	993
+GFX_Q_I31PROBLEM_004_00	年間絶滅する種の総数(1998年調べ)	Q_I31PROBLEM_004	32
+GFX_Q_I31PROBLEM_004_01	約1000種	Q_I31PROBLEM_004	161
+GFX_SAVE_01	メモリーカードの空きが不足しています	P_SUBST02/007,Q_ITEMNAMEW*/001	0
+GFX_SAVE_02	ポートA	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_03	ポートB	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_04	ポートC	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_05	ポートD	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_06	セーブには5ブロックの空きが必要です	P_SUBST02/007	0
+GFX_SAVE_07	セーブには　ブロックの空きが必要です	TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_08	メモリーカードの準備が出来ていません	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_09	現在使用しているコントローラに	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_10	メモリーカードをセットしてください	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_11	を行うファイルを選択して下さい	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_12	このファイルにはデータが存在します	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_13	上書きしてもよろしいですか？	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_14	はい	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_15	いいえ	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_16	セーブ	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_17	ロード	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_18	コメント	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_19	が終了しました	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_20	に失敗しました	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_21	中です	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_22	メモリーカードを抜かないで下さい	P_SUBST02/007,Q_ITEMNAMEW*/001	0
+GFX_SAVE_23	セーブ、またはロードを選択して下さい	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_24	新規にファイルを作成します	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_25	よろしいですか？	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_26	見たい写真を選択して下さい	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_27	データのロードを行います	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_28	拡張ソケット1	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_29	拡張ソケット2	P_SUBST02/007,TITLELOAD/006,Q_ITEMNAMEW*/001	0
+GFX_SAVE_30	ロードするデータがありません	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_31	サブタイトル	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_32	を行うメモリーカードを選択して下さい	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_33	コメントを変更する写真を選択して下さい	P_SUBST02/007,TITLELOAD/006	0
+GFX_SAVE_34	データがありません	P_SUBST02/008,TITLELOAD/007	0
+GFX_SAVE_35	メモリーカードをチェックしています	P_SUBST02/008,TITLELOAD/007,Q_ITEMNAMEW*/001	0
+GFX_SAVE_36	使用するメモリーカードを選択して下さい	P_SUBST02/008,TITLELOAD/007	0
+GFX_SAVE_37	フォトデータがロードされていません	P_SUBST02/008,TITLELOAD/007	0
+GFX_SAVE_38	コメント変更の内容をセーブします	P_SUBST02/008,TITLELOAD/007	0
+GFX_SAVE_39	削除する写真を選択して下さい	P_SUBST02/008	0
+GFX_SAVE_40	写真を削除します	P_SUBST02/008	0
+GFX_SAVE_41	削除しています	P_SUBST02/008	0
+GFX_SAVE_42	写真を削除しました	P_SUBST02/008	0
+GFX_SAVE_43	写真の削除に失敗しました	P_SUBST02/008	0
+GFX_SAVE_44	このエリアのマップを持っていません	P_SUBST02/008	0
+GFX_SAVE_45	セーブを行うメモリーカードを選択して下さい	Q_ITEMNAMEW*/001	0
+GFX_SAVE_46	PHOTO　のデータが存在しています	Q_ITEMNAMEW*/001	0
+GFX_SAVE_47	セーブが終了しました	Q_ITEMNAMEW*/001	0
+GFX_SAVE_48	セーブに失敗しました	Q_ITEMNAMEW*/001	0
+GFX_SAVE_49	セーブ中です	Q_ITEMNAMEW*/001	0
+GFX_SAVE_50	撮影に失敗しました	Q_ITEMNAMEW*/001	0
+GFX_SAVE_51	PHOTOデータは9枚までです	Q_ITEMNAMEW*/001	0
+GFX_SAVE_52	データを削除してから撮影して下さい	Q_ITEMNAMEW*/001	0
+GFX_SAVE_53	ビジュアルメモリの空きが不足しています	TITLELOAD/006	0
+GFX_SAVE_54	ビジュアルメモリを抜かないで下さい	TITLELOAD/006	0
+GFX_MENU_01	ハンティング結果	P_SUBST02/001	0
+GFX_MENU_02	写真をロード	P_SUBST02/001	0
+GFX_MENU_03	アルバム	P_SUBST02/001	0
+GFX_MENU_04	写真にコメント	P_SUBST02/001	0
+GFX_MENU_05	写真を削除	P_SUBST02/001	0
+GFX_DISC_01	ディスク　を入れてください。	Q_DISCCHANGE/002	0
+GFX_DISC_02	このディスクはディスク　です。	Q_DISCCHANGE/003	0
+GFX_DISC_03	ディスク　を入れてください。	Q_DISCCHANGE/003	0
+GFX_DISC_04	このディスクは「Dの食卓2」のゲームディスク	Q_DISCCHANGE/004	0
+GFX_DISC_05	ではありません。	Q_DISCCHANGE/004,Q_DISCCHANGE/005	0
+GFX_DISC_06	「Dの食卓2」のディスク　を入れてください。	Q_DISCCHANGE/004,Q_DISCCHANGE/005	0
+GFX_DISC_07	これは、Dreamcast用のゲームディスク	Q_DISCCHANGE/005	0
+GFX_CONT_01	この後、本編がスタートします。キンバリーと会話をし、武器やアイテムを手に入れ吹雪吹き荒れる、外の世界へと出て行くことになります。『Dの食卓2』は、このようなイベントシーン全てがリアルタイムの描画で行われ、ストーリーの進行に合わせて数多く組み込まれています。また、イベントシーンの他、建物内でのアドベンチャー、外での移動、モンスターとのバトルの、4つの要素で『Dの食卓2』は構成されています。	Q_CONTINUETEXT1/000	0
+GFX_WARN_01	本ソフトには、	ZWARNING	0
+GFX_WARN_02	残酷・グロテスクな表現が含まれています。	ZWARNING	0
+GFX_MAPB_T	地図B	P_COMTIT18__d2	0
+GFX_MAPB_B	広大な森と、幾つかの山に囲まれた、マリーン地区の地図。フランス語で「邪悪」という意味を持つ大きなマリーン湖が載っている。BSトラベラーズ発行、縮尺は6千分の1程度の簡易版携帯用地図。	P_COMTIT18__d2	0
+GFX_MAPC_T	地図C	P_COMTIT18__d3	0
+GFX_MAPC_B	ダスキー川より南にあたるモレーン地区、タカカウ・エリアの地図。巨大なコンドル・ピークと呼ばれる峰を削って作られたため起伏が激しく、道が入り組んでいる。北にはモレーン北地区への石橋がある。	P_COMTIT18__d3	0
+GFX_MAPD_T	地図D	P_COMTIT18__d4	0
+GFX_MAPD_B	ダスキー川によって南北に分けられるモレーン地区の地図。地区北部、石橋の北には巨大なアイリス・クレーターがあり、その北には永きに渡り、人々から畏怖されてきた山、デスマウンテンがそびえ立っている。	P_COMTIT18__d4	0
+GFX_MAPP_A01	墜落現場	P_SUBSTAT/025	0
+GFX_MAPP_A02	ルフス・ルックアウト	P_SUBSTAT/025,P_SUBST01/036	0
+GFX_MAPP_A03	石の山小屋	P_SUBSTAT/025	0
+GFX_MAPP_A04	シャノン・マウンテン	P_SUBSTAT/025,P_SUBST01/036	0
+GFX_MAPP_A05	地下採掘場	P_SUBSTAT/025,P_SUBST01/036	0
+GFX_MAPP_A06	マウント・ポートン	P_SUBSTAT/025,P_SUBST01/036	0
+GFX_MAPP_A07	最初の山小屋	P_SUBSTAT/025,P_SUBST01/036	0
+GFX_MAPP_A08	墜落事故現場	P_SUBST01/036	0
+GFX_MAPP_A09	石造りの山小屋	P_SUBST01/036	0
+GFX_MAPP_B01	カスケード・マウンテン	P_SUBST01__d2/037	0
+GFX_MAPP_B02	観測所入口	P_SUBST01__d2/037	0
+GFX_MAPP_B03	マリーン・レイク	P_SUBST01__d2/037	0
+GFX_MAPP_B04	オリバー・ピーク	P_SUBST01__d2/037	0
+GFX_MAPP_B05	ブレナー薬品	P_SUBST01__d2/037	0
+GFX_MAPP_B06	トンネル	P_SUBST01__d2/037	0
+GFX_MAPP_B07	観測所	P_SUBST01__d2/037	0
+GFX_MAPP_B08	森の山小屋	P_SUBST01__d2/037	0
+GFX_MAPP_D01	タカカウ・ピークス	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D02	アイリス・フォールズ	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D03	北の石橋	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D04	音楽家の家	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D05	モレーン・レイク	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D06	デスマウンテン	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D07	マーサの家	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D08	宗教家の家	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D09	ルーシー・パートン研究所	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D10	ダスキー・リバー	P_SUBST01__d3/037,P_SUBST01__d4/037	0
+GFX_MAPP_D11	クレーター	P_SUBST01__d3/037,P_SUBST01__d4/037	0
